@@ -7,14 +7,27 @@ I build autonomous multi-agent workflows, LLM-powered content pipelines, and dat
 
 Core Tech Stack & Expertise
 
-• AI & Agentic Workflows: Python, LangGraph, LangChain, Structured Outputs, Self-Correction Loops, Gemini & OpenAI APIs
-• SEO & Growth Engineering: Automated On-Page & Technical SEO, JSON-LD Schema Generation, Google Search Console (GSC) API, SERP Analysis, Marketplace Feed Optimization
-• Web & E-Commerce Integrations: WordPress & WooCommerce REST API, Automated Internal Linking Graphs, 24/7 Task Schedulers
+• Agentic AI & RAG Systems: Python, LangGraph, LangChain, Hybrid Search (Dense + BM25), Qdrant, Semantic Caching (Redis), Self-Correction Loops, Structured Outputs
+• MLOps & Production APIs: FastAPI, MLflow (Experiment Tracking & Model Registry), Drift Monitoring (PSI & Mean-Shift), Docker & Docker Compose, GitHub Actions CI/CD, Streamlit
+• E-Commerce & SEO Automation: WooCommerce REST API, Google Search Console (GSC) API, JSON-LD Schema Generation, Automated Internal Linking & Marketplace Feeds
 
-Featured Projects
+Featured Production Projects
 
-• Autonomous E-Commerce SEO Agents: A multi-agent LangGraph system featuring automated keyword strategy, anti-cannibalization checks, hallucination guardrails, JSON-LD validation, and live WooCommerce deployment.
-• (You can add links and short descriptions of your other 2 video projects right here!)
+
+1. Autonomous Multi-Agent E-Commerce SEO System
+
+End-to-end self-correcting multi-agent SEO & marketplace growth pipeline built with LangGraph, Python, and WooCommerce API.
+• Highlights: Anti-cannibalization keyword strategy, hallucination guardrails grounded in live product catalogs, automated JSON-LD schema validation, and a 24/7 scheduler with off-page PR reporting.
+
+2. Enterprise-DocuMind (Production RAG Pipeline)
+
+Enterprise document Q&A engine featuring Hybrid Search (Qdrant), Two-Level Semantic Caching (Redis), FastAPI, and Streamlit.
+• Highlights: Reciprocal Rank Fusion (RRF) combining dense embeddings with sparse BM25, grounded answers with page-level citations, graceful degradation fallbacks, and full Docker Compose deployment.
+
+3. ChurnGuard-MLOps (End-to-End ML Pipeline)
+
+Offline-first customer churn prediction lifecycle powered by MLflow Registry, FastAPI, Drift Monitoring, and GitHub Actions CI/CD.
+• Highlights: Automated data validation, ROC-AUC promotion gates (@champion alias), PSI & mean-shift feature drift detection, and an interactive Streamlit business dashboard.
 
 Connect With Me
 
